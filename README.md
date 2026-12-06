@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- Banner: change "YOUR%20NAME" to Aditya Jha (use %20 for spaces) -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,10,30,50&height=220&section=header&text=YOUR%20NAME&fontSize=48&fontColor=ffffff&fontAlignY=38&animation=fadeIn" width="100%" alt="Header banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,10,30,50&height=220&section=header&text=Aditya Jha&fontSize=48&fontColor=ffffff&fontAlignY=38&animation=fadeIn" width="100%" alt="Header banner"/>
 
   <!-- Typing line: edit the text after "lines=" (separate lines with ;  and spaces with +) -->
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=61AFEF&center=true&vCenter=true&repeat=true&width=750&height=50&lines=Learning+Go+%26+Kubernetes;Contributing+to+cloud-native+open+source;Preparing+for+GSoC+%26+LFX+2027" alt="Typing text"/>
