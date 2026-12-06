@@ -1,6 +1,6 @@
 <div align="center">
 
-  <!-- Banner: change "YOUR%20NAME" to your name (use %20 for spaces) -->
+  <!-- Banner: change "YOUR%20NAME" to Aditya Jha (use %20 for spaces) -->
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,10,30,50&height=220&section=header&text=YOUR%20NAME&fontSize=48&fontColor=ffffff&fontAlignY=38&animation=fadeIn" width="100%" alt="Header banner"/>
 
   <!-- Typing line: edit the text after "lines=" (separate lines with ;  and spaces with +) -->
@@ -9,7 +9,7 @@
   <br/><br/>
 
   <!-- Badges: replace the LinkedIn handle; delete any badge you don't want -->
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/aditya-jha-developer/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://github.com/Aditya-scp"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 
 </div>
@@ -21,7 +21,7 @@
 ```bash
 $ cat profile.env
 
-NAME     = "Your Name"
+NAME     = "Aditya Jha"
 STUDY    = "Your degree, year, college"
 FOCUS    = ["Go", "Kubernetes", "Open Source"]
 LEARNING = ["Concurrency in Go", "client-go", "The operator pattern"]
