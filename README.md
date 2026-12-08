@@ -33,11 +33,11 @@ GOALS    = ["First merged PRs", "GSoC 2027", "LFX Mentorship 2027"]
 ### Learning roadmap
 
 <!-- Tick items by changing [ ] to [x] as you finish them -->
-- [ ] Go fundamentals (Tour of Go, Go by Example)
-- [ ] Testing and concurrency in Go (goroutines, channels, `context`)
-- [ ] Docker and Linux basics
-- [ ] Kubernetes basics (pods, deployments, services, RBAC)
-- [ ] Operator pattern: CRDs, controllers, `client-go`
+- [x] Go fundamentals (Tour of Go, Go by Example)
+- [x] Testing and concurrency in Go (goroutines, channels, `context`)
+- [x] Docker and Linux basics
+- [x] Kubernetes basics (pods, deployments, services, RBAC)
+- [x] Operator pattern: CRDs, controllers, `client-go`
 - [ ] First merged open-source PR
 - [ ] 3–5 merged PRs in one project
 
@@ -48,7 +48,7 @@ GOALS    = ["First merged PRs", "GSoC 2027", "LFX Mentorship 2027"]
 <!-- Add a row for every PR or issue you work on. Use real links only. -->
 | Project | Contribution | Status |
 |---|---|---|
-| _org/repo_ | [#123 short description](https://github.com/org/repo/pull/123) | Open / Merged |
+| _Meshery_ | [Upgrading entire repo to Go version 1.27.1](https://github.com/meshery/meshsync/issues/608) | Open  |
 
 ---
 
@@ -67,29 +67,33 @@ GOALS    = ["First merged PRs", "GSoC 2027", "LFX Mentorship 2027"]
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">Project One</h3>
-      <p align="center"><code>Go</code> • <code>Docker</code></p>
-      <p>One or two sentences on what it does and what you learned building it.</p>
-      <p align="center"><a href="https://github.com/Aditya-scp/project-one"><b>View repository »</b></a></p>
+      <h3 align="center">EV-charging-staion-finder</h3>
+      <p align="center"><code>Go</code> • <code>Python</code></p>
+      <p>A location-based EV Charging Station Finder featuring GPS-powered discovery, interactive maps, advanced filtering, availability insights, and a custom Hash Table-powered Flask backend.
+      Implemented a custom ZIP-code-based Hash Table using polynomial rolling hashing and separate chaining, along with a secondary index for efficient station retrieval and updates.</p>
+      <p align="center"><a href="https://github.com/Aditya-scp/EV-charging-station-finder"><b>View repository »</b></a></p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">Project Two</h3>
-      <p align="center"><code>Go</code> • <code>Kubernetes</code></p>
-      <p>One or two sentences on what it does and what you learned building it.</p>
-      <p align="center"><a href="https://github.com/Aditya-scp/project-two"><b>View repository »</b></a></p>
+      <h3 align="center">ERP</h3>
+      <p align="center"><code>Go</code> • <code>Typescript/Docker</code></p>
+      <p>Developed a multi-tenant School Management SaaS platform using Next.js App Router and Expo, supporting web and mobile application development.
+        Integrated Supabase for PostgreSQL database management, authentication, and storage, implementing database migrations, seed data, and Row Level Security (RLS) tests for data protection.
+---</p>
+      <p align="center"><a href="https://github.com/Aditya-scp/ERP"><b>View repository »</b></a></p>
     </td>
   </tr>
 </table>
 
----
 
 ### GitHub stats
 
 <div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Aditya-scp&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aditya-scp&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"/>
+  <img height="180" src="https://vercel.app" alt="GitHub stats"/>
+  <img height="180" src="https://vercel.app" alt="Top languages"/>
+</div>
 
-  <br/><br/>
+<br/><br/>
+
 
   <!-- Snake: this image appears only after the snake workflow has run once (see README steps) -->
   <img src="https://raw.githubusercontent.com/Aditya-scp/Aditya-scp/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake"/>
