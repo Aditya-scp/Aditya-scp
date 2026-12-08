@@ -85,12 +85,8 @@ GOALS    = ["First merged PRs", "GSoC 2027", "LFX Mentorship 2027"]
 </table>
 
 
-### GitHub stats
+### contrib-eater 🐍
 
-<div align="center">
-  <img height="180" src="https://vercel.app" alt="GitHub stats"/>
-  <img height="180" src="https://vercel.app" alt="Top languages"/>
-</div>
 
 <br/><br/>
 
