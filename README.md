@@ -38,7 +38,7 @@ GOALS    = ["First merged PRs", "GSoC 2027", "LFX Mentorship 2027"]
 - [x] Docker and Linux basics
 - [x] Kubernetes basics (pods, deployments, services, RBAC)
 - [x] Operator pattern: CRDs, controllers, `client-go`
-- [ ] First merged open-source PR
+- [x] First merged open-source PR
 - [ ] 3–5 merged PRs in one project
 
 ---
@@ -48,14 +48,14 @@ GOALS    = ["First merged PRs", "GSoC 2027", "LFX Mentorship 2027"]
 <!-- Add a row for every PR or issue you work on. Use real links only. -->
 | Project | Contribution | Status |
 |---|---|---|
-| _Meshery_ | [Upgrading entire repo to Go version 1.27.1](https://github.com/meshery/meshsync/issues/608) | Open  |
+| _Meshery_ | [Upgrading entire repo to Go version 1.27.1](https://github.com/meshery/meshsync/issues/608) | Merged (5-commits) ✅  |
 
 ---
 
 ### Tech
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=go,docker,kubernetes,linux,bash,git,githubactions,prometheus" alt="Tech stack"/>
+  <img src="https://skillicons.dev/icons?i=go,docker,kubernetes,linux,bash,git,githubactions,prometheus,photoshop,python,react,html,css,js,java" alt="Tech stack"/>
 </div>
 
 <!-- Only keep icons for tools you have actually used. Icon names: https://skillicons.dev -->
