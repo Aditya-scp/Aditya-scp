@@ -48,7 +48,8 @@ GOALS    = ["First merged PRs", "GSoC 2027", "LFX Mentorship 2027"]
 <!-- Add a row for every PR or issue you work on. Use real links only. -->
 | Project | Contribution | Status |
 |---|---|---|
-| _Meshery_ | [Upgrading entire repo to Go version 1.27.1](https://github.com/meshery/meshsync/issues/608) | Merged (5-commits) ✅  |
+| _Meshery_ | [Upgrading entire repo to Go version 1.27.5](https://github.com/meshery/meshsync/pull/714) | Merged (3-commits) ✅  |
+| _Meshery_ | [Upgrade golangci-lint and fix lint issues](https://github.com/meshery/meshsync/pull/696) | Merged (5-commits) ✅  |
 
 ---
 
